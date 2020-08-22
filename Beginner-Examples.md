@@ -126,6 +126,7 @@ end
 That's it for its basic functionalities. Of course, there are much better uses for this module than just on a brick, so I look forward to what creative things you can do with it!
 
 If you want to change any of the module's default settings, you can do so by opening up the module script and going down til you see this part:
+
 ![](https://i.imgur.com/FyxyrG7.png)
 
 | Notice |
