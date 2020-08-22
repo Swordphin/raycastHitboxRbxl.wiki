@@ -37,7 +37,7 @@ end
 hitbox.OnHit:Connect(onTouch)
 TOOL.Activated:Connect(onActivation)
 ```
-Check out Getting Started for more examples.
+Check out [Getting Started](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Beginner-Examples) for more examples.
 
 ## Links
 - [API](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-Index)
