@@ -21,6 +21,7 @@ local TOOL       = script.Parent
 local RAYCAST    = require(RaycastHitboxV2)
 
 local hitbox = RAYCAST:Initialize(TOOL, {CHARACTER})
+hitbox:SetPoints(TOOL.Handle, {Vector3.new(1, 0, 0), Vector3.new(5, 0, 0), Vector3.new(10, 0, 0)}) --- Alternatively you can use attachments instead
 
 function onTouch(hit, humanoid)
     print(hit.Name)
@@ -36,7 +37,7 @@ end
 hitbox.OnHit:Connect(onTouch)
 TOOL.Activated:Connect(onActivation)
 ```
-More examples can be found on the demonstration page.
+Check out Getting Started for more examples.
 
 ## Links
 - Documentation
