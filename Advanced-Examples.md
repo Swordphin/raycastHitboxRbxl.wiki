@@ -1,5 +1,9 @@
 This section incorporates some niche cases. For most cases, the [beginner examples](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Beginner-Examples) is all you need to fully maximize the potential of this module, but perhaps you can find some use cases here as well.
 
+# Contents
+- [Link Attachments](#link-attachments)
+- [Part Mode](#part-mode)
+
 ## Link Attachments
 We can combine two attachments together with a raycast by using the [LinkAttachments](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-linkattachments--attachment-attachment1-attachment-attachment2-) function. Provided we have two parts with each having their own attachment.
 
