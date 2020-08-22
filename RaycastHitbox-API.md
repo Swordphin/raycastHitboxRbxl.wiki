@@ -1,5 +1,7 @@
+These functions can be directly used on the module itself.
+
 ## Constructors
-### _[HitboxObject](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API)_ Initialize( _[instance](https://developer.roblox.com/en-us/api-reference/class/Instance) object_, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table) ignoreList_ )
+### _[HitboxObject](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API)_ RaycastHitbox:Initialize( _[instance](https://developer.roblox.com/en-us/api-reference/class/Instance) object_, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table) ignoreList_ )
 
 Returns a [HitboxObject](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API) that contains information and functions needed for basic hit detection functionality.
 
