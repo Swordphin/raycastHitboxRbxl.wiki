@@ -1,7 +1,7 @@
 ## Welcome
-- [# Home](https://github.com/Swordphin/raycastHitboxRbxl/wiki)
+- [Home](https://github.com/Swordphin/raycastHitboxRbxl/wiki)
 ## Getting Started
-- # Setup
-- # Examples
+- Setup
+- Examples
 ## Documentation
-- [# API](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Documentation)
+- [API](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Documentation)
