@@ -133,6 +133,6 @@ If you want to change any of the module's default settings, you can do so by ope
 | It is **highly recommended** that you turn off ``DebugMode`` once you are done play testing. The part visualizer is a massive performance hog and you do not want it to be running at runtime. If you need it to run at runtime for testing purposes, consider utilizing the [Hitbox:DebugMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) function to turn it on/off at will. |
 
 ## More Examples
-- [Advanced Examples]()
+- [Advanced Examples](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Advanced-Examples)
 - [API Documentation](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-Index)
 - [Need more help? Ask me!](https://devforum.roblox.com/t/raycast-hitbox-module-for-all-your-melee-needs/374482)
