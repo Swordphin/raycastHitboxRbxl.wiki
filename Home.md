@@ -2,7 +2,7 @@
 <!-- toc -->
 - [Introduction](#introduction)
 - [Example Usage](#example-usage)
-- [API](#api)
+- [Links](#links)
 <!-- tocstop -->
 
 ## Introduction
@@ -36,3 +36,8 @@ end
 hitbox.OnHit:Connect(onTouch)
 TOOL.Activated:Connect(onActivation)
 ```
+More examples can be found on the demonstration page.
+
+## Links
+- Documentation
+- [Support & Help](https://devforum.roblox.com/t/raycast-hitbox-module-for-all-your-melee-needs/374482/1)
