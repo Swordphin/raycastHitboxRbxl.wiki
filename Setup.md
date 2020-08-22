@@ -2,7 +2,10 @@ This initial setup guide will walk you through the most basic form of making thi
 
 ## Contents
 - [Initial Requirements](#initial-requirements)
-- [Making a 
+- [Making a Deadly Part (Lazy Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Setup#making-a-deadly-part-the-easylazy-way)
+- [Making a Deadly Part (Intermediate Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Setup#making-a-deadly-part-intermediate-way)
+- [Conclusion](#conclusion)
+- [Advanced Examples](#more-examples)
 
 ## Initial Requirements
 1. Download the raycastHitboxRbxl module from [Roblox](https://www.roblox.com/library/4196546346/RaycastHitbox) or [Github](https://github.com/Swordphin/raycastHitboxRbxl).
@@ -121,3 +124,5 @@ end
 
 ## Conclusion
 That's it for its basic functionalities. Of course, there are much better uses for this module than just on a brick, so I look forward to what creative things you can do with it!
+
+## More Examples
