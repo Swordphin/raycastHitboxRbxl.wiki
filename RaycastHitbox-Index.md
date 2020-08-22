@@ -1,11 +1,8 @@
 The following section outlines the baseline functions for [raycastHitboxRbxl](https://github.com/Swordphin/raycastHitboxRbxl).
 
 ## Constructors
-[RaycastHitbox:Initialize](y) <br>
+[RaycastHitbox:Initialize](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API) <br>
 
 ## Functions
-[RaycastHitbox:Deinitialize](y) <br>
-[RaycastHitbox:GetHitbox](y) <br>
-
-### _[HitboxObject](yoyo)_ RaycastHitbox:Initialize( _[instance](https://developer.roblox.com/en-us/api-reference/class/Instance) object_, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table) ignoreList_ )
-
+[RaycastHitbox:Deinitialize](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API#functions) <br>
+[RaycastHitbox:GetHitbox](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API#functions) <br>
