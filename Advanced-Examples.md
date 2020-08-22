@@ -20,4 +20,4 @@ newHitbox:HitStart()
 ```
 ![](https://i.imgur.com/zx5chLH.png)
 
-Wherever the part/attachment moves, the raycasting will also follow alongside it. Useful mainly for traps or if you wan to have mainly vertical hit detection.
+Wherever the part/attachment moves, the raycasting will also follow alongside it. Useful mainly for traps or if you want to have mainly vertical hit detection.
