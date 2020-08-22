@@ -16,4 +16,4 @@ The following section outlines the baseline functions for [raycastHitboxRbxl](ht
 [Hitbox:HitStop](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) <br>
 
 ## Events
-[Hitbox.OnHit](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) <br>
+[Hitbox.OnHit](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Events) <br>
