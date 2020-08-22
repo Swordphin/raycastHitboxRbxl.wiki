@@ -4,4 +4,4 @@
 - Setup
 - Examples
 ## Documentation
-- [API](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Documentation)
+- [API](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-Index)
