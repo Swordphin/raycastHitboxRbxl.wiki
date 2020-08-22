@@ -40,5 +40,5 @@ TOOL.Activated:Connect(onActivation)
 Check out Getting Started for more examples.
 
 ## Links
-- Documentation
+- [API](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-Index)
 - [Support & Help](https://devforum.roblox.com/t/raycast-hitbox-module-for-all-your-melee-needs/374482/1)
