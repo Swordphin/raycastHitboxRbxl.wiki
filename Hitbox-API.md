@@ -33,3 +33,18 @@ Specifies two attachments to be connected like a link. The Raycast module will r
 Removes a link of an attachment. Only needs the primary attachment (first parameter of LinkAttachments) to work. Will automatically sever the connection to the second attachment.
 
 ### _[void](https://developer.roblox.com/en-us/articles/Nil)_ HitStart ()
+
+Starts firing the rays for hit detection. Will only damage the target once. Call HitStop to reset the target pool so you can damage the same targets again. If HitStart hits a target(s), OnHit event will be called.
+
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ HitStop ()
+
+Stops firing the rays and resets the target pool. Will do nothing if no rays are being fired from the hitbox.
+
+## Events
+### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnHit ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ hitPart, _[humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_ hitHumanoid, _[raycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult) results_ )
+
+| Notice |
+| :--     |
+| If your hitbox's PartMode is enabled, ``hitHumanoid`` will return nil. It is your responsibility to check if the humanoid exists. |
+
+Fires when a part intersects a raycast.
