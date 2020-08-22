@@ -1,1 +1,35 @@
+## Properties
+### _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ raycastParams
+
+Returns information about the current HitboxObject's RaycastParams. Writing to this property with your own RaycastParam settings will also change the way the raycasting works.
+
 ## Functions
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ DebugMode ( _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ debugRays )
+
+Turns on or off the part visualizer for the raycasts. Highly recommended to leave it off for production games or feel the wrath of performance lost.
+
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ PartMode ( _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ checkPart )
+
+Defaults to ``false``.
+
+Turns on or off the individual part tracking for hit detection. In a nutshell, if this is on, it will behave like the traditional [BasePart.Touched](https://developer.roblox.com/en-us/api-reference/event/BasePart/Touched) where the OnHit event will fire for every part intersected.
+
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ SetPoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points )
+
+Merges existing Hitbox points with new Vector3 values relative to the part position. Automatically caches the results to the hitbox (meaning you don't need to reinitialize the hitbox for it to take effect).
+
+This part can be a descendent of your original Hitbox model or can be an entirely different instance that is not related to the hitbox (example: Have a weapon with attachments and you can then add in more vector3 points without instancing new attachments, great for dynamic hitboxes).
+
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ RemovePoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points )
+
+Removes the given [Vector3](https://developer.roblox.com/en-us/api-reference/datatype/Vector3) values provided the part was the same as the ones you set in SetPoints.
+
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ LinkAttachments ( _[attachment](https://developer.roblox.com/en-us/api-reference/class/Attachment)_ attachment1, _[attachment](https://developer.roblox.com/en-us/api-reference/class/Attachment)_ attachment2 )
+
+Specifies two attachments to be connected like a link. The Raycast module will raycast between these two points instead of following each frame.
+
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ UnlinkAttachments ( _[attachment](https://developer.roblox.com/en-us/api-reference/class/Attachment)_ attachment1 )
+
+Removes a link of an attachment. Only needs the primary attachment (first parameter of LinkAttachments) to work. Will automatically sever the connection to the second attachment.
+
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ HitStart ()
