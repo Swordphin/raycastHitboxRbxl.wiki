@@ -10,3 +10,29 @@
 
 The module is written entirely in Roblox Lua and requires no additional dependencies.
 
+The goal of this module is to provide an accurate and fast alternative to melee (and in some cases ranged) hit detection without the need to rely on physics based touch systems which are often unreliable.
+
+## Example Usage
+#### Basic Tool Example
+```lua
+local PLAYER     = game.Players.LocalPlayer
+local CHARACTER  = PLAYER.Character or PLAYER.CharacterAdded:Wait()
+local TOOL       = script.Parent
+local RAYCAST    = require(RaycastHitboxV2)
+
+local hitbox = RAYCAST:Initialize(TOOL, {CHARACTER})
+
+function onTouch(hit, humanoid)
+    print(hit.Name)
+    humanoid:TakeDamage(25)
+end
+
+function onActivation()
+    hitbox:HitStart()
+    wait(2)
+    hitbox:HitStop()
+end
+
+hitbox.OnHit:Connect(onTouch)
+TOOL.Activated:Connect(onActivation)
+```
