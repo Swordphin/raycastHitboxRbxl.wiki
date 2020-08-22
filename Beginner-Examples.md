@@ -2,8 +2,8 @@ This initial setup guide will walk you through the most basic form of making thi
 
 ## Contents
 - [Initial Requirements](#initial-requirements)
-- [Making a Deadly Part (Lazy Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Setup#making-a-deadly-part-the-easylazy-way)
-- [Making a Deadly Part (Intermediate Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Setup#making-a-deadly-part-intermediate-way)
+- [Making a Deadly Part (Lazy Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Beginner-Examples#making-a-deadly-part-the-easylazy-way)
+- [Making a Deadly Part (Intermediate Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Beginner-Examples#making-a-deadly-part-intermediate-way)
 - [Conclusion](#conclusion)
 - [Advanced Examples](#more-examples)
 
