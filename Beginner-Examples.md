@@ -4,6 +4,7 @@ This initial setup guide will walk you through the most basic form of making thi
 - [Initial Requirements](#initial-requirements)
 - [Making a Deadly Part (Lazy Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Beginner-Examples#making-a-deadly-part-the-easylazy-way)
 - [Making a Deadly Part (Intermediate Way)](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Beginner-Examples#making-a-deadly-part-intermediate-way)
+- [Utilizing an Ignore List](#utilizing-an-ignore-list)
 - [Conclusion](#conclusion)
 - [Advanced Examples](#more-examples)
 
@@ -121,6 +122,18 @@ end
 ```
 
 ![](https://i.imgur.com/YK09jCg.png)
+
+## Utilizing an Ignore List
+Let's say you want to adapt this code to your tools and weapons. There are instances where you don't want your own weapons to damage yourself so we shall utilize the second parameter of Initialize to ignore certain instances.
+
+```lua
+local ignoreList = {MyCharacter} --- remember to define our character!
+
+-- We will construct a new hitbox for our sword
+local newHitbox = RAYCAST_HITBOX:Initialize(Sword, ignoreList)
+
+--- The raycasts will no longer damage your character or any objects you put in the ignore list!
+```
 
 ## Conclusion
 That's it for its basic functionalities. Of course, there are much better uses for this module than just on a brick, so I look forward to what creative things you can do with it!
