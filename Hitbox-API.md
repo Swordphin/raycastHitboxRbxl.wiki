@@ -14,11 +14,15 @@ Defaults to ``false``.
 
 Turns on or off the individual part tracking for hit detection. In a nutshell, if this is on, it will behave like the traditional [BasePart.Touched](https://developer.roblox.com/en-us/api-reference/event/BasePart/Touched) where the OnHit event will fire for every part intersected.
 
-### _[void](https://developer.roblox.com/en-us/articles/Nil)_ SetPoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points )
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ SetPoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points, _[string](https://developer.roblox.com/en-us/api-reference/lua-docs/string)_ groupName )
 
 Merges existing Hitbox points with new Vector3 values relative to the part position. Automatically caches the results to the hitbox (meaning you don't need to reinitialize the hitbox for it to take effect).
 
 This part can be a descendent of your original Hitbox model or can be an entirely different instance that is not related to the hitbox (example: Have a weapon with attachments and you can then add in more vector3 points without instancing new attachments, great for dynamic hitboxes).
+
+| Optional Parameter |
+| :--     |
+| **groupName**: When specified, if these points hit something, OnHit will return the same groupName parameter, allowing you to do different things depending on where your weapons hit. |
 
 ### _[void](https://developer.roblox.com/en-us/articles/Nil)_ RemovePoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points )
 
@@ -41,10 +45,10 @@ Starts firing the rays for hit detection. Will only damage the target once. Call
 Stops firing the rays and resets the target pool. Will do nothing if no rays are being fired from the hitbox.
 
 ## Events
-### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnHit ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ hitPart, _[humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_ hitHumanoid, _[raycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult) results_ )
+### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnHit ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ hitPart, _[humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_ hitHumanoid, _[raycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult) results_, _[string](https://developer.roblox.com/en-us/api-reference/lua-docs/string)_ groupName )
 
 | Notice |
 | :--     |
 | If your hitbox's PartMode is enabled, ``hitHumanoid`` will return nil. It is your responsibility to check if the humanoid exists. |
 
-Fires when a part intersects a raycast.
+Fires when a part intersects a raycast. Will return the part it hits plus any raycast results. It will also return the point's *groupName* (nil by default).
