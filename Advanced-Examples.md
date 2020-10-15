@@ -3,6 +3,7 @@ This section incorporates some niche cases. For most cases, the [beginner exampl
 # Contents
 - [Link Attachments](#link-attachments)
 - [Part Mode](#part-mode)
+- [Grouping / Hit Distinction](#hit-distinction)
 
 ## Link Attachments
 We can combine two attachments together with a raycast by using the [LinkAttachments](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-linkattachments--attachment-attachment1-attachment-attachment2-) function. Provided we have two parts with each having their own attachment.
@@ -43,3 +44,36 @@ newHitbox.OnHit:Connect(function(hit)
     print(hit.Name)
 end)
 ```
+
+## Hit Distinction
+Individual raycast points on your weapons or melee entities can have specific "group names" tagged to them. When these points hit a target, the OnHit event will return the groupName as its fourth parameter, allowing you to do more things depending on where the weapon hit. For example, Super Smash Bro Marth character has a mechanic known as a "tipper" which increases damage near the outer part of his blade. Similar ideas can be employed here.
+
+**Attachment Method**
+
+Insert a [StringValue](https://developer.roblox.com/en-us/api-reference/class/StringValue) into the desired attachment point. The value in the StringValue should be the name of the group you want it to be. If you are using Link Attachments, only the primary attachment needs the StringValue.
+
+![](https://i.imgur.com/WUBlFG9.png)
+
+**SetPoints Method**
+```lua
+local Points = {
+     Vector3.new(0, 5, 0),
+     Vector3.new(0, 10, 0)
+}
+
+local GroupName = "Tipper"
+Hitbox:SetPoints(part, Points, GroupName)
+```
+
+# Example
+```lua
+Hitbox.OnHit:Connect(function(part, humanoid, raycastResults, groupName)
+     if groupName == "Tipper" then
+          humanoid:TakeDamage(200)
+     else
+          humanoid:TakeDamage(30)
+     end
+end)
+```
+Video Example (yellow is the tipper, green is normal): 
+https://imgur.com/Qgfej4K
