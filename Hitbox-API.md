@@ -52,3 +52,7 @@ Stops firing the rays and resets the target pool. Will do nothing if no rays are
 | If your hitbox's PartMode is enabled, ``hitHumanoid`` will return nil. It is your responsibility to check if the humanoid exists. |
 
 Fires when a part intersects a raycast. Will return the part it hits plus any raycast results. It will also return the point's *groupName* (nil by default).
+
+### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnUpdate ( _[Vector3](https://developer.roblox.com/en-us/api-reference/datatype/Vector3)_ pointPosition)
+
+When a hitbox is active, fires for every point on every frame, returning a point's current position in the world.
