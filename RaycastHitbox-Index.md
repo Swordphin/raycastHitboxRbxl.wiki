@@ -17,3 +17,4 @@ The following section outlines the baseline functions for [raycastHitboxRbxl](ht
 
 ## Events
 [Hitbox.OnHit](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Events) <br>
+[Hitbox.OnUpdate](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#rbxscriptsignal-onupdate--vector3-pointposition-) <br>
