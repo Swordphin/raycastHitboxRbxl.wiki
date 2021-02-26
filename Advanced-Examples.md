@@ -80,7 +80,7 @@ Video Example (yellow is the tipper, green is normal):
 https://imgur.com/Qgfej4K
 
 ## Hitbox Time Scheduler
-Instead of using wait(), spawn(), or delay() which are prone to throttling, consider using RaycastHitbox's internal custom time scheduler to automatically switch the hitbox off for you. Using this will allow you to continue the script without it yielding. It is extremely simple to use, all you need to do is give HitStart a number. The module will use its preexisting loop to calculate the time automatically with no added performance lost. No hassles and no additional threads created.
+Instead of using wait(), spawn(), or delay() which are prone to throttling, consider using RaycastHitbox's internal custom time scheduler to automatically switch the hitbox off for you. Using this will allow you to continue the script without it yielding. It is extremely simple to use, all you need to do is give HitStart a number. The module will use its preexisting loop to calculate the time automatically with no added performance cost. No hassles and no additional threads created.
 
 ```lua
 local turnOffAfterThisAmountOfSeconds = 5
