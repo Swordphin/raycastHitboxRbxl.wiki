@@ -36,9 +36,9 @@ Specifies two attachments to be connected like a link. The Raycast module will r
 
 Removes a link of an attachment. Only needs the primary attachment (first parameter of LinkAttachments) to work. Will automatically sever the connection to the second attachment.
 
-### _[void](https://developer.roblox.com/en-us/articles/Nil)_ HitStart ()
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ HitStart ( _[number](https://developer.roblox.com/en-us/articles/Numbers)_ seconds )
 
-Starts firing the rays for hit detection. Will only damage the target once. Call HitStop to reset the target pool so you can damage the same targets again. If HitStart hits a target(s), OnHit event will be called.
+Starts firing the rays for hit detection. Will only damage the target once. Call HitStop to reset the target pool so you can damage the same targets again. If HitStart hits a target(s), OnHit event will be called. Can specify an optional argument in seconds for the module to automatically turn off the Hitbox after 'N' seconds.
 
 ### _[void](https://developer.roblox.com/en-us/articles/Nil)_ HitStop ()
 
