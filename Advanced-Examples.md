@@ -4,6 +4,7 @@ This section incorporates some niche cases. For most cases, the [beginner exampl
 - [Link Attachments](#link-attachments)
 - [Part Mode](#part-mode)
 - [Grouping / Hit Distinction](#hit-distinction)
+- [Turning off a Hitbox automatically after a few seconds](#hitbox-time-scheduler)
 
 ## Link Attachments
 We can combine two attachments together with a raycast by using the [LinkAttachments](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-linkattachments--attachment-attachment1-attachment-attachment2-) function. Provided we have two parts with each having their own attachment.
@@ -77,3 +78,15 @@ end)
 ```
 Video Example (yellow is the tipper, green is normal): 
 https://imgur.com/Qgfej4K
+
+## Hitbox Time Scheduler
+Instead of using wait(), spawn(), or delay() which are prone to throttling, consider using RaycastHitbox's internal custom time scheduler to automatically switch the hitbox off for you. Using this will allow you to continue the script without it yielding. It is extremely simple to use, all you need to do is give HitStart a number and the module will use its preexisting Heartbeat loop to calculate the time automatically with no added performance lost.
+
+```lua
+local turnOffAfterThisAmountOfSeconds = 5
+
+Hitbox:HitStart(turnOffAfterThisAmountOfSeconds) --- Turns off after 5 seconds automatically
+
+--- Does not yield the thread, the script will automatically continue
+print("Hey! I still print!")
+```
