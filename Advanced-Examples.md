@@ -20,7 +20,7 @@ local RAYCAST_HITBOX = require(RS.RaycastHitboxV2)
 
 -- We will construct a new hitbox for our part
 local newHitbox = RAYCAST_HITBOX:Initialize(workspace.Part1) --- Part1 or Part2, doesn' really matter for this example
-newHitbox:LinkAttachment(workspace.Part1.Link1, workspace.Part2.Link2)
+newHitbox:LinkAttachments(workspace.Part1.Link1, workspace.Part2.Link2)
 
 newHitbox:HitStart()
 ```
