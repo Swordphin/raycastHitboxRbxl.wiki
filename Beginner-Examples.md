@@ -9,7 +9,7 @@ This initial setup guide will walk you through the most basic form of making thi
 - [Advanced Examples](#more-examples)
 
 ## Initial Requirements
-1. Download the raycastHitboxRbxl module from [Roblox](https://www.roblox.com/library/4196546346/RaycastHitbox) or [Github](https://github.com/Swordphin/raycastHitboxRbxl).
+1. Download the raycastHitboxRbxl module from [Roblox](https://www.roblox.com/library/7034457254/RaycastHitboxV4) or [Github](https://github.com/Swordphin/raycastHitboxRbxl).
 2. Place the module in a place where scripts can easily reference it, such as [ReplicatedStorage](https://developer.roblox.com/en-us/api-reference/class/ReplicatedStorage).
 
 ## Making a Deadly Part (The Easy/Lazy Way)
