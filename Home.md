@@ -31,6 +31,9 @@ local RaycastParams = RaycastParams.new()
 RaycastParams.FilterDescendantsInstances = {Character}
 RaycastParams.FilterType = Enum.RaycastFilterType.Blacklist
 
+--- Set our Hitbox's RaycastParams to the one we just created
+Hitbox.RaycastParams = RaycastParams
+
 --- Create our Touch function
 function OnTouch(hit, humanoid)
     print(hit.Name)
