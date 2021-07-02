@@ -19,17 +19,13 @@ If true, writes print logs to the output. Things like if it can find attachments
 
 Defaults to RaycastHitbox.DetectionMode.Default (1). Determines how the hit detection of the hitbox should be applied. Refer down below on all different types of DetectionModes.
 
-* **Default** - Checks if a humanoid exists when this hitbox touches a part. The hitbox will not return humanoids it has already hit for the duration the hitbox has been active.
-* **PartMode** - OnHit will return every hit part (in respect to the hitbox's RaycastParams), regardless if it's ascendant has a humanoid or not. OnHit will no longer return a humanoid so you will have to check it. The hitbox will not return parts it has already hit for the duration the hitbox has been active.
-* **Bypass** - PERFORMANCE MAY SUFFER IF THERE ARE A LOT OF PARTS. Use only if necessary. Similar to PartMode, the hitbox will return every hit part. Except, it will keep returning parts even if it has already hit them. Warning: If you have multiple raycast or attachment points, each raycast will also call OnHit. Allows you to create your own filter system.
+* **Default** (1) - Checks if a humanoid exists when this hitbox touches a part. The hitbox will not return humanoids it has already hit for the duration the hitbox has been active.
+
+* **PartMode** (2) - OnHit will return every hit part (in respect to the hitbox's RaycastParams), regardless if it's ascendant has a humanoid or not. OnHit will no longer return a humanoid so you will have to check it. The hitbox will not return parts it has already hit for the duration the hitbox has been active.
+
+* **Bypass** (3+) - PERFORMANCE MAY SUFFER IF THERE ARE A LOT OF PARTS. Use only if necessary. Similar to PartMode, the hitbox will return every hit part. Except, it will keep returning parts even if it has already hit them. Warning: If you have multiple raycast or attachment points, each raycast will also call OnHit. Allows you to create your own filter system.
 
 ## Functions
-
-### _[void](https://developer.roblox.com/en-us/articles/Nil)_ PartMode ( _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ checkPart )
-
-Defaults to ``false``.
-
-Turns on or off the individual part tracking for hit detection. In a nutshell, if this is on, it will behave like the traditional [BasePart.Touched](https://developer.roblox.com/en-us/api-reference/event/BasePart/Touched) where the OnHit event will fire for every part intersected.
 
 ### _[void](https://developer.roblox.com/en-us/articles/Nil)_ SetPoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points, _[string](https://developer.roblox.com/en-us/api-reference/lua-docs/string)_ groupName )
 
