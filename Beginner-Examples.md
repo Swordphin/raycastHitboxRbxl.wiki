@@ -27,11 +27,11 @@ This initial setup guide will walk you through the most basic form of making thi
 ![](https://i.imgur.com/a1lBkUz.png)
 ```lua
 -- << Initial Setup >> 
-local RS = game:GetService("ReplicatedStorage")
-local RAYCAST_HITBOX = require(RS.RaycastHitboxV2)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RaycastHitbox = require(ReplicatedStorage.RaycastHitboxV4)
 
 -- We will construct a new hitbox for our part
-local newHitbox = RAYCAST_HITBOX:Initialize(script.Parent)
+local newHitbox = RaycastHitbox.new(script.Parent)
 
 -- Tell the module that we want to start firing the raycasts
 newHitbox:HitStart()
@@ -45,11 +45,11 @@ newHitbox:HitStart()
 
 ```lua
 -- << Initial Setup >> 
-local RS = game:GetService("ReplicatedStorage")
-local RAYCAST_HITBOX = require(RS.RaycastHitboxV2)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RaycastHitbox = require(ReplicatedStorage.RaycastHitboxV4)
 
 -- We will construct a new hitbox for our part
-local newHitbox = RAYCAST_HITBOX:Initialize(script.Parent)
+local newHitbox = RaycastHitbox.new(script.Parent)
 
 -- Makes a new event listener for raycast hits
 newHitbox.OnHit:Connect(function(hit, humanoid)
@@ -69,11 +69,11 @@ newHitbox:HitStart()
 
 ```lua
 -- << Initial Setup >> 
-local RS = game:GetService("ReplicatedStorage")
-local RAYCAST_HITBOX = require(RS.RaycastHitboxV2)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RaycastHitbox = require(ReplicatedStorage.RaycastHitboxV4)
 
 -- We will construct a new hitbox for our part
-local newHitbox = RAYCAST_HITBOX:Initialize(script.Parent)
+local newHitbox = RaycastHitbox.new(script.Parent)
 
 -- Makes a new event listener for raycast hits
 newHitbox.OnHit:Connect(function(hit, humanoid)
@@ -84,8 +84,9 @@ end)
 -- Let's just run it on a loop, cause why not?
 while true do
     newHitbox:HitStart()
-    wait(3)
+    wait(5)
     newHitbox:HitStop()
+    wait(5)
 end
 ```
 
