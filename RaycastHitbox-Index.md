@@ -1,10 +1,9 @@
 The following section outlines the baseline functions for [raycastHitboxRbxl](https://github.com/Swordphin/raycastHitboxRbxl).
 
 ## Constructors
-[RaycastHitbox:Initialize](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API) <br>
+[RaycastHitbox.new](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API) <br>
 
 ## Functions
-[RaycastHitbox:Deinitialize](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API#functions) <br>
 [RaycastHitbox:GetHitbox](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API#functions) <br>
 [Hitbox:DebugMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) <br>
 [Hitbox:PartMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-partmode--boolean-checkpart-) <br>
@@ -14,6 +13,7 @@ The following section outlines the baseline functions for [raycastHitboxRbxl](ht
 [Hitbox:UnlinkAttachments](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-unlinkattachments--attachment-attachment1-) <br>
 [Hitbox:HitStart](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-hitstart-) <br>
 [Hitbox:HitStop](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-hitstop-) <br>
+[Hitbox:Destroy](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-destroy-) <br>
 
 ## Events
 [Hitbox.OnHit](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Events) <br>
