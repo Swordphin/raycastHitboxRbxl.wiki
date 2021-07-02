@@ -68,6 +68,10 @@ Disables the hitbox, cleans up all internal signals, sets itself to nil and mark
 | :--     |
 | If your hitbox's DetectionMode is not on Default, ``hitHumanoid`` will return nil. It is your responsibility to check if the humanoid exists. |
 
+| Notice 2 |
+| :--     |
+| OnHit supports only one connection at this time. Connecting OnHit multiple times will overwrite its current functionality with the most recent one (not the normal stacking ability like normal Roblox connections support). This was made to ensure that developers do not need to worry about disconnecting their OnHits. You can change this functionality in the Signals script. |
+
 Fires when a part intersects a raycast. Will return the part it hits plus any raycast results. It will also return the point's *groupName* (nil by default).
 
 ### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnUpdate ( _[Vector3](https://developer.roblox.com/en-us/api-reference/datatype/Vector3)_ pointPosition )
