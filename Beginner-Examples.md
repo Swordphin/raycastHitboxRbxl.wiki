@@ -147,7 +147,7 @@ If you want to change any of the module's default settings, you can do so by ope
 
 | Notice |
 | :---- |
-| It is **highly recommended** that you turn off ``Visualizer`` once you are done playtesting. The part visualizer is a massive performance hog and you do not want it to be running at runtime. If you need it to run at runtime for testing purposes, consider utilizing the [Hitbox:DebugMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) function to turn it on/off at will. |
+| It is **highly recommended** that you turn off ``Visualizer`` once you are done playtesting. The part visualizer is a massive performance hog and you do not want it to be running at runtime. If you need it to run at runtime for testing purposes, consider utilizing the [Hitbox.Visualizer](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#boolean-visualizer) property to turn it on/off at will. |
 
 ## More Examples
 - [Advanced Examples](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Advanced-Examples)
