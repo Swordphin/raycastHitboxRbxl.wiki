@@ -27,9 +27,9 @@ Defaults to RaycastHitbox.DetectionMode.Default (1). Determines how the hit dete
 
 ## Functions
 
-### _[void](https://developer.roblox.com/en-us/articles/Nil)_ SetPoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points, _[string](https://developer.roblox.com/en-us/api-reference/lua-docs/string)_ groupName )
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ SetPoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ | _[bone](https://developer.roblox.com/en-us/api-reference/class/Bone)_ instance, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points, _[string](https://developer.roblox.com/en-us/api-reference/lua-docs/string)_ groupName )
 
-Merges existing Hitbox points with new Vector3 values relative to the part position. Automatically caches the results to the hitbox (meaning you don't need to reinitialize the hitbox for it to take effect).
+Merges existing Hitbox points with new Vector3 values relative to the part / bone position.
 
 This part can be a descendent of your original Hitbox model or can be an entirely different instance that is not related to the hitbox (example: Have a weapon with attachments and you can then add in more vector3 points without instancing new attachments, great for dynamic hitboxes).
 
@@ -37,7 +37,7 @@ This part can be a descendent of your original Hitbox model or can be an entirel
 | :--     |
 | **groupName**: When specified, if these points hit something, OnHit will return the same groupName parameter, allowing you to do different things depending on where your weapons hit. |
 
-### _[void](https://developer.roblox.com/en-us/articles/Nil)_ RemovePoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ part, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points )
+### _[void](https://developer.roblox.com/en-us/articles/Nil)_ RemovePoints ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ | _[bone](https://developer.roblox.com/en-us/api-reference/class/Bone)_ instance, _[table](https://developer.roblox.com/en-us/api-reference/lua-docs/table)_ vector3Points )
 
 Removes the given [Vector3](https://developer.roblox.com/en-us/api-reference/datatype/Vector3) values provided the part was the same as the ones you set in SetPoints.
 
