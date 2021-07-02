@@ -49,7 +49,7 @@ Stops firing the rays and resets the target pool. Will do nothing if no rays are
 
 | Notice |
 | :--     |
-| If your hitbox's PartMode is enabled, ``hitHumanoid`` will return nil. It is your responsibility to check if the humanoid exists. |
+| If your hitbox's DetectionMode is not on Default, ``hitHumanoid`` will return nil. It is your responsibility to check if the humanoid exists. |
 
 Fires when a part intersects a raycast. Will return the part it hits plus any raycast results. It will also return the point's *groupName* (nil by default).
 
