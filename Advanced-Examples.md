@@ -54,7 +54,7 @@ Individual raycast points on your weapons or melee entities can have specific "g
 
 **Attachment Method**
 
-Insert a [StringValue](https://developer.roblox.com/en-us/api-reference/class/StringValue) into the desired attachment point and name it **Group**. The value in the StringValue should be the name of the group you want it to be. If you are using Link Attachments, only the primary attachment needs the StringValue.
+Set an [Attribute](https://developer.roblox.com/en-us/articles/instance-attributes) into the desired attachment point and name it **Group**. The value in the attribute should be the name of the group you want it to be. If you are using Link Attachments, only the primary attachment needs the attribute. The Group attribute name can be changed in the module as well.
 
 ![](https://i.imgur.com/WUBlFG9.png)
 
