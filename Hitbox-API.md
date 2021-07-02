@@ -59,7 +59,7 @@ Stops firing the rays and resets the target pool. Will do nothing if no rays are
 
 ### _[void](https://developer.roblox.com/en-us/articles/Nil)_ Destroy ()
 
-Disables the hitbox, cleans up all internal signals, sets itself to nil and marks it for garbage collection to be deleted in the next frame.
+Disables the hitbox, cleans up all internal signals, sets itself to nil and marks it for garbage collection to be deleted in the next frame. It will also be automatically called if the object used for hitboxes (if specified initially) is destroyed.
 
 ## Events
 ### _[RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal)_ OnHit ( _[basePart](https://developer.roblox.com/en-us/api-reference/class/BasePart)_ hitPart, _[humanoid](https://developer.roblox.com/en-us/api-reference/class/Humanoid)_ hitHumanoid, _[raycastResult](https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult) results_, _[string](https://developer.roblox.com/en-us/api-reference/lua-docs/string)_ groupName )
