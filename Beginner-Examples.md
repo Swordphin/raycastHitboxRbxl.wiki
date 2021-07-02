@@ -99,11 +99,11 @@ Instancing attachments via scripts can be performance hungry or doing them by ha
 
 ```lua
 -- << Initial Setup >> 
-local RS = game:GetService("ReplicatedStorage")
-local RAYCAST_HITBOX = require(RS.RaycastHitboxV2)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RaycastHitbox = require(ReplicatedStorage.RaycastHitboxV4)
 
 -- We will construct a new hitbox for our part
-local newHitbox = RAYCAST_HITBOX:Initialize(script.Parent)
+local newHitbox = RaycastHitbox.new(script.Parent)
 
 -- We can use SetPoints to create new DmgPoints artificially
 newHitbox:SetPoints(script.Parent, {Vector3.new(0, 3, 0), Vector3.new(-5, 3, 0), Vector3.new(5, 3, 0)})
@@ -117,21 +117,25 @@ end)
 -- Let's just run it on a loop, cause why not?
 while true do
     newHitbox:HitStart()
-    wait(3)
+    wait(5)
     newHitbox:HitStop()
+    wait(5)
 end
 ```
 
 ![](https://i.imgur.com/YK09jCg.png)
 
 ## Utilizing an Ignore List
-Let's say you want to adapt this code to your tools and weapons. There are instances where you don't want your own weapons to damage yourself so we shall utilize the second parameter of Initialize to ignore certain instances.
+Let's say you want to adapt this code to your tools and weapons. There are instances where you don't want your own weapons to damage yourself. We can ignore certain targets by using RaycastParams.
 
 ```lua
-local ignoreList = {MyCharacter} --- remember to define our character!
+local Params = RaycastParams.new()
+Params.FilterDescendantsInstances = {MyCharacter} --- remember to define our character!
+Params.FilterType = Enum.RaycastFilterType.Blacklist
 
 -- We will construct a new hitbox for our sword
-local newHitbox = RAYCAST_HITBOX:Initialize(Sword, ignoreList)
+local newHitbox = RaycastHitbox.new(Sword)
+newHitbox.RaycastParams = Params --- Define our RaycastParams
 
 --- The raycasts will no longer damage your character or any objects you put in the ignore list!
 ```
@@ -139,13 +143,11 @@ local newHitbox = RAYCAST_HITBOX:Initialize(Sword, ignoreList)
 ## Conclusion
 That's it for its basic functionalities. Of course, there are much better uses for this module than just on a brick, so I look forward to what creative things you can do with it!
 
-If you want to change any of the module's default settings, you can do so by opening up the module script and going down til you see this part:
-
-![](https://i.imgur.com/FyxyrG7.png)
+If you want to change any of the module's default settings, you can do so by opening up the module script and any scripts inside.
 
 | Notice |
 | :---- |
-| It is **highly recommended** that you turn off ``DebugMode`` once you are done play testing. The part visualizer is a massive performance hog and you do not want it to be running at runtime. If you need it to run at runtime for testing purposes, consider utilizing the [Hitbox:DebugMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) function to turn it on/off at will. |
+| It is **highly recommended** that you turn off ``Visualizer`` once you are done playtesting. The part visualizer is a massive performance hog and you do not want it to be running at runtime. If you need it to run at runtime for testing purposes, consider utilizing the [Hitbox:DebugMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) function to turn it on/off at will. |
 
 ## More Examples
 - [Advanced Examples](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Advanced-Examples)
