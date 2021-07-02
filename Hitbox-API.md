@@ -13,12 +13,17 @@ If true, writes print logs to the output. Things like if it can find attachments
 
 ### _[number](https://developer.roblox.com/en-us/articles/Numbers)_ DetectionMode
 
+| Notice |
+| :--     |
+| This parameter only accepts a value between 1 - 3. Writing a value above 3 will default to Bypass DetectionMode. |
 
+Defaults to RaycastHitbox.DetectionMode.Default (1). Determines how the hit detection of the hitbox should be applied. Refer down below on all different types of DetectionModes.
+
+* **Default** - Checks if a humanoid exists when this hitbox touches a part. The hitbox will not return humanoids it has already hit for the duration the hitbox has been active.
+* **PartMode** - OnHit will return every hit part (in respect to the hitbox's RaycastParams), regardless if it's ascendant has a humanoid or not. OnHit will no longer return a humanoid so you will have to check it. The hitbox will not return parts it has already hit for the duration the hitbox has been active.
+* **Bypass** - PERFORMANCE MAY SUFFER IF THERE ARE A LOT OF PARTS. Use only if necessary. Similar to PartMode, the hitbox will return every hit part. Except, it will keep returning parts even if it has already hit them. Warning: If you have multiple raycast or attachment points, each raycast will also call OnHit. Allows you to create your own filter system.
 
 ## Functions
-### _[void](https://developer.roblox.com/en-us/articles/Nil)_ DebugMode ( _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ debugRays )
-
-Turns on or off the part visualizer for the raycasts. Highly recommended to leave it off for production games or feel the wrath of performance lost.
 
 ### _[void](https://developer.roblox.com/en-us/articles/Nil)_ PartMode ( _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ checkPart )
 
