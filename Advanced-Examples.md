@@ -15,11 +15,11 @@ We can use the following code to link the attachments. The module will raycast b
 
 ```lua
 --- This script is in the workspace
-local RS = game:GetService("ReplicatedStorage")
-local RAYCAST_HITBOX = require(RS.RaycastHitboxV2)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RaycastHitbox = require(ReplicatedStorage.RaycastHitboxV4)
 
 -- We will construct a new hitbox for our part
-local newHitbox = RAYCAST_HITBOX:Initialize(workspace.Part1) --- Part1 or Part2, doesn' really matter for this example
+local newHitbox = RaycastHitbox.new(workspace.Part1) --- Part1 or Part2, doesn' really matter for this example
 newHitbox:LinkAttachments(workspace.Part1.Link1, workspace.Part2.Link2)
 
 newHitbox:HitStart()
@@ -28,18 +28,21 @@ newHitbox:HitStart()
 
 Wherever the part/attachment moves, the raycasting will also follow alongside it. Useful mainly for traps or if you want to have mainly vertical hit detection.
 
-## Part Mode
-By default, raycastHitRbxl only hits a target one time once it detects its humanoid. Depending on your use cases, you often may want to detect multiple parts of a rig (for example, you want a sword to detect a shield so you can code in custom block logic or deflect). Consider using [PartMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-partmode--boolean-checkpart-) for this. Essentially it acts like the default Touched function for [parts](https://developer.roblox.com/en-us/api-reference/event/BasePart/Touched).
+## Detection Modes
+By default, raycastHitRbxl only hits a target one time once it detects its humanoid. Depending on your use cases, you often may want to detect multiple parts of a rig (for example, you want a sword to detect a shield so you can code in custom block logic or deflect). Consider using [Detection Modes](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-partmode--boolean-checkpart-) for this. Essentially it acts as the default Touched function for [parts](https://developer.roblox.com/en-us/api-reference/event/BasePart/Touched).
 
 ```lua
-local RS = game:GetService("ReplicatedStorage")
-local RAYCAST_HITBOX = require(RS.RaycastHitboxV2)
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RaycastHitbox = require(ReplicatedStorage.RaycastHitboxV4)
 
 -- We will construct a new hitbox for our part
-local newHitbox = RAYCAST_HITBOX:Initialize(MySwordModel, {MyPlayerCharacter})
+local newHitbox = RaycastHitbox.new(MySwordModel) 
+newHitbox.RaycastParams = RaycastParams.new()
+newHitbox.RaycastParams.FilterDescendantsInstances = {MyPlayerCharacter}
+newHitbox.RaycastParams.FilterType = Enum.RaycastFilterType.Blacklist
 
 -- Turn on Part Mode
-newHitbox:PartMode(true)
+newHitbox.DetectionMode = RaycastHitbox.DetectionMode.PartMode
 
 newHitbox.OnHit:Connect(function(hit)
     print(hit.Name)
