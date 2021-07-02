@@ -15,27 +15,38 @@ The goal of this module is to provide an accurate and fast alternative to melee 
 ## Example Usage
 #### Basic Tool Example
 ```lua
-local PLAYER     = game.Players.LocalPlayer
-local CHARACTER  = PLAYER.Character or PLAYER.CharacterAdded:Wait()
-local TOOL       = script.Parent
-local RAYCAST    = require(RaycastHitboxV2)
+local Player = game.Players.LocalPlayer
+local Character = player.Character or player.CharacterAdded:Wait()
+local Tool = script.Parent
+local RaycastModule = require(RaycastHitboxV4)
 
-local hitbox = RAYCAST:Initialize(TOOL, {CHARACTER})
-hitbox:SetPoints(TOOL.Handle, {Vector3.new(1, 0, 0), Vector3.new(5, 0, 0), Vector3.new(10, 0, 0)}) --- Alternatively you can use attachments instead
+--- Create the hitbox for our tool
+local Hitbox = RaycastModule.new(tool)
 
-function onTouch(hit, humanoid)
+--- Create raycast points for our tool
+Hitbox:SetPoints(Tool.Handle, {Vector3.new(1, 0, 0), Vector3.new(5, 0, 0), Vector3.new(10, 0, 0)}) --- Alternatively you can use attachments instead
+
+--- Create RaycastParams to ignore our character so we don't accidentally damage ourselves
+local RaycastParams = RaycastParams.new()
+RaycastParams.FilterDescendantsInstances = {Character}
+RaycastParams.FilterType = Enum.RaycastFilterType.Blacklist
+
+--- Create our Touch function
+function OnTouch(hit, humanoid)
     print(hit.Name)
     humanoid:TakeDamage(25)
 end
 
-function onActivation()
-    hitbox:HitStart()
-    wait(2)
-    hitbox:HitStop()
+--- What happens when we activate our tool?
+function OnActivation()
+    Hitbox:HitStart() --- Starts the hit detection
+    wait(10) --- Wait a few seconds
+    Hitbox:HitStop() --- Stops the hit detection
 end
 
-hitbox.OnHit:Connect(onTouch)
-TOOL.Activated:Connect(onActivation)
+--- Event listeners
+Hitbox.OnHit:Connect(OnTouch)
+Tool.Activated:Connect(OnActivation)
 ```
 Check out [Getting Started](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Beginner-Examples) for more examples.
 
