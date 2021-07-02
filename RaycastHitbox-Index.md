@@ -3,10 +3,14 @@ The following section outlines the baseline functions for [raycastHitboxRbxl](ht
 ## Constructors
 [RaycastHitbox.new](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API) <br>
 
+## Properties
+[Hitbox.RaycastParams](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#raycastparams-raycastparams) <br>
+[Hitbox.Visualizer](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#boolean-visualizer) <br>
+[Hitbox.DebugLog](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#boolean-debuglog) <br>
+[Hitbox.DetectionMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#number-detectionmode) <br>
+
 ## Functions
 [RaycastHitbox:GetHitbox](https://github.com/Swordphin/raycastHitboxRbxl/wiki/RaycastHitbox-API#functions) <br>
-[Hitbox:DebugMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#Functions) <br>
-[Hitbox:PartMode](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-partmode--boolean-checkpart-) <br>
 [Hitbox:SetPoints](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-setpoints--basepart-part-table-vector3points-) <br>
 [Hitbox:RemovePoints](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-removepoints--basepart-part-table-vector3points-) <br>
 [Hitbox:LinkAttachments](https://github.com/Swordphin/raycastHitboxRbxl/wiki/Hitbox-API#void-linkattachments--attachment-attachment1-attachment-attachment2-) <br>
