@@ -1,7 +1,19 @@
 ## Properties
-### _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ raycastParams
+### _[RaycastParams](https://developer.roblox.com/en-us/api-reference/datatype/RaycastParams)_ RaycastParams
 
 Returns information about the current HitboxObject's RaycastParams. Writing to this property with your own RaycastParam settings will also change the way the raycasting works.
+
+### _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ Visualizer
+
+If true, turns on the visualizer for the raycasts to see where you are aiming them. Highly recommended to leave it off for production games to conserve performance.
+
+### _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ DebugLog
+
+If true, writes print logs to the output. Things like if it can find attachments will be recorded.
+
+### _[number](https://developer.roblox.com/en-us/articles/Numbers)_ DetectionMode
+
+
 
 ## Functions
 ### _[void](https://developer.roblox.com/en-us/articles/Nil)_ DebugMode ( _[boolean](https://developer.roblox.com/en-us/articles/Boolean)_ debugRays )
