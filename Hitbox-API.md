@@ -17,13 +17,25 @@ If true, writes print logs to the output. Things like if it can find attachments
 | :--     |
 | This parameter only accepts a value between 1 - 3. Writing a value above 3 will default to Bypass DetectionMode. |
 
-Defaults to RaycastHitbox.DetectionMode.Default (1). Determines how the hit detection of the hitbox should be applied. Refer down below on all different types of DetectionModes.
+Defaults to RaycastHitbox.DetectionMode.Default (1). Determines how the hit detection of the hitbox should be applied. Refer down below to all different types of DetectionModes.
 
 * **Default** (1) - Checks if a humanoid exists when this hitbox touches a part. The hitbox will not return humanoids it has already hit for the duration the hitbox has been active.
 
 * **PartMode** (2) - OnHit will return every hit part (in respect to the hitbox's RaycastParams), regardless if it's ascendant has a humanoid or not. OnHit will no longer return a humanoid so you will have to check it. The hitbox will not return parts it has already hit for the duration the hitbox has been active.
 
 * **Bypass** (3+) - PERFORMANCE MAY SUFFER IF THERE ARE A LOT OF PARTS. Use only if necessary. Similar to PartMode, the hitbox will return every hit part. Except, it will keep returning parts even if it has already hit them. Warning: If you have multiple raycast or attachment points, each raycast will also call OnHit. Allows you to create your own filter system.
+
+### _[number](https://developer.roblox.com/en-us/articles/Numbers)_ SignalType
+
+| Notice |
+| :--     |
+| This parameter only accepts a value between 1 - 2. Writing a value above 2 will default to Single. |
+
+Defaults to RaycastHitbox.SignalType.Single (2). Determines how the signal behaviour should be applied. Refer down below to all different types of SignalTypes.
+
+* **Default** (1) - Acts similarly to [RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal). If you need to listen up to the hitbox from multiple scripts or entities, OnUpdate/OnHit will fire to all listeners.
+
+* **Single** (2) - Default behaviour of RaycastHitbox due to legacy purposes. OnUpdate/OnHit accepts only one listener. OnUpdate/OnHit will only fire to the most recent listener.
 
 ## Functions
 
