@@ -35,7 +35,7 @@ Defaults to RaycastHitbox.SignalType.Single (2). Determines how the signal behav
 
 * **Default** (1) - Acts similarly to [RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal). If you need to listen to the hitbox from multiple scripts or entities, OnUpdate/OnHit will fire to all listeners (in the order that they are hooked to).
 
-* **Single** (2) - Default behaviour of RaycastHitbox due to legacy purposes. OnUpdate/OnHit accepts only one listener. OnUpdate/OnHit will only fire to the most recent listener.
+* **Single** (2) - Default behaviour of RaycastHitbox due to legacy purposes. OnUpdate/OnHit accepts only one listener. OnUpdate/OnHit will ignore and garbage collects any old listeners and only fires to the most recent listener.
 
 ## Functions
 
