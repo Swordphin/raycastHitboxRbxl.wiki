@@ -33,7 +33,7 @@ Defaults to RaycastHitbox.DetectionMode.Default (1). Determines how the hit dete
 
 Defaults to RaycastHitbox.SignalType.Single (2). Determines how the signal behaviour should be applied. Refer down below to all different types of SignalTypes.
 
-* **Default** (1) - Acts similarly to [RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal). If you need to listen up to the hitbox from multiple scripts or entities, OnUpdate/OnHit will fire to all listeners.
+* **Default** (1) - Acts similarly to [RBXScriptSignal](https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal). If you need to listen to the hitbox from multiple scripts or entities, OnUpdate/OnHit will fire to all listeners (in the order that they are hooked to).
 
 * **Single** (2) - Default behaviour of RaycastHitbox due to legacy purposes. OnUpdate/OnHit accepts only one listener. OnUpdate/OnHit will only fire to the most recent listener.
 
